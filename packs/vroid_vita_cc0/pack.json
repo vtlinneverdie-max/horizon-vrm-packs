@@ -1,0 +1,20 @@
+{
+  "id": "vroid_vita_cc0",
+  "name": "Vita (VRoid CC0 Sample)",
+  "author": "pixiv Inc. (VRoid Studio)",
+  "license": "CC0-1.0",
+  "description": "Official VRoid Studio CC0 female anime sample avatar with 15 VRM 0.x blendshapes and 18 hair/outfit SpringBones.",
+  "model": "vita.vrm",
+  "scale": 1.0,
+  "head_scale": 1.0,
+  "source_url": "https://github.com/madjin/vrm-samples/blob/master/vroid/beta/Vita.vrm",
+  "tags": [
+    "original",
+    "vroid",
+    "vrm-0.x",
+    "cc0",
+    "anime",
+    "springbone",
+    "sfw"
+  ]
+}

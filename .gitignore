@@ -1,0 +1,22 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Temporary archives & backups
+*.zip
+*.7z
+*.rar
+*.bak
+*.tmp

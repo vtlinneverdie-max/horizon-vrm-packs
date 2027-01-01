@@ -1,0 +1,18 @@
+{
+  "id": "vrm_starter_anims",
+  "name": "VRM Starter Animations (MIT)",
+  "author": "TK256 & ZaberKo",
+  "license": "MIT",
+  "description": "12 generic VRMC_vrm_animation (.vrma) clips under MIT license covering idle, jump, and 10 expressive emotes for testing retargeting, auto-grounding, and the V-key emote wheel.",
+  "animations_dir": ".",
+  "source_url": "https://github.com/tk256ailab/vrm-viewer",
+  "tags": [
+    "animations",
+    "vrma",
+    "mit",
+    "starter",
+    "emotes",
+    "idle",
+    "jump"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "_example_config_only_pack",
+  "name": "Example Config-Only Patch / 純設定補丁範例包",
+  "author": "OriginalModelAuthor (Config by CommunityContributor)",
+  "license": "Config: MIT / Model: See Official Download Page",
+  "description": "Config-only tuning patch for a model that forbids redistribution. Download the .vrm from model_download_url and drop it into this folder. / 適用於禁止二次分發模型的純設定補丁包，請至 model_download_url 下載模型後放入本資料夾。",
+  "model": "character.vrm",
+  "preview": "preview.png",
+  "scale": 1.05,
+  "head_scale": 1.1,
+  "spring_stiffness": 0.95,
+  "spring_drag": 1.1,
+  "spring_gravity": 0.85,
+  "spring_wind": 1.0,
+  "source_url": "https://example.com/creators/original-model-page",
+  "model_download_url": "https://example.com/creators/original-model-download",
+  "store_url": "https://example.booth.pm/items/0000000",
+  "tags": [
+    "config-only",
+    "tuning",
+    "sfw",
+    "example"
+  ]
+}

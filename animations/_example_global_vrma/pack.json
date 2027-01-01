@@ -1,0 +1,16 @@
+{
+  "id": "_example_global_vrma",
+  "name": "Example Global VRMA Pack / 通用 VRMA 動作範例包",
+  "author": "YourAnimatorName",
+  "license": "CC0-1.0",
+  "description": "Example Track C global .vrma animation pack shared across standalone VRM models when placed in vrm-animations/. / 軌道 C 通用 .vrma 動作包範例，放入 vrm-animations/ 即可讓所有單檔 VRM 共用。",
+  "preview": "preview.png",
+  "animations_dir": ".",
+  "source_url": "https://example.com/creators/global-vrma-pack",
+  "tags": [
+    "animations",
+    "vrma",
+    "cc0",
+    "example"
+  ]
+}

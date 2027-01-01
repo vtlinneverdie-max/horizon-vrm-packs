@@ -1,0 +1,32 @@
+{
+  "id": "_example_original_avatar",
+  "name": "Example Original Avatar / 原創角色範例包",
+  "author": "YourCreatorName",
+  "license": "CC-BY-4.0",
+  "description": "Example Track A full avatar pack with scale, SpringBone physics, and per-state animation overrides. / 軌道 A 完整原創角色包範例，示範縮放、物理骨骼與動作覆寫設定。",
+  "model": "avatar.vrm",
+  "preview": "preview.png",
+  "animations_dir": "animations",
+  "scale": 1.0,
+  "head_scale": 1.05,
+  "spring_stiffness": 1.0,
+  "spring_drag": 1.0,
+  "spring_gravity": 0.9,
+  "spring_wind": 1.1,
+  "animations": {
+    "cross_fade_sec": 0.18,
+    "idle": {
+      "clip": "custom_idle.vrma",
+      "speed": 1.0,
+      "auto_ground": true
+    },
+    "run": "procedural"
+  },
+  "source_url": "https://example.com/creators/your-original-avatar",
+  "tags": [
+    "original",
+    "cc-by-4.0",
+    "sfw",
+    "example"
+  ]
+}

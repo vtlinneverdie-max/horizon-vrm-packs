@@ -1,0 +1,21 @@
+{
+  "id": "vroid_hair_sample_male_cc0",
+  "name": "HairSample Male (VRoid CC0 Sample)",
+  "author": "pixiv Inc. (VRoid Studio)",
+  "license": "CC0-1.0",
+  "description": "Official VRoid Studio CC0 male anime sample avatar with 14 VRM 0.x blendshapes and 10 SpringBones.",
+  "model": "hair_sample_male.vrm",
+  "scale": 1.0,
+  "head_scale": 1.0,
+  "source_url": "https://github.com/madjin/vrm-samples/blob/master/vroid/beta/HairSample_Male.vrm",
+  "tags": [
+    "original",
+    "vroid",
+    "vrm-0.x",
+    "cc0",
+    "anime",
+    "male",
+    "springbone",
+    "sfw"
+  ]
+}
