@@ -1,0 +1,20 @@
+{
+  "id": "vrm_constraint_twist_sample",
+  "name": "VRM1 Constraint Twist Sample",
+  "author": "pixiv Inc.",
+  "license": "VRM-Public-License-1.0",
+  "description": "Official pixiv VRM 1.0 reference avatar with MToon materials, 18 preset morph expressions, 22 SpringBones, bone LookAt, and Roll/Aim constraints.",
+  "model": "constraint_twist_sample.vrm",
+  "scale": 1.0,
+  "head_scale": 1.0,
+  "source_url": "https://github.com/vrm-c/vrm-specification/tree/master/samples/VRM1_Constraint_Twist_Sample",
+  "tags": [
+    "original",
+    "official-sample",
+    "vrm-1.0",
+    "mtoon",
+    "springbone",
+    "constraints",
+    "sfw"
+  ]
+}

@@ -49,6 +49,8 @@ Official community repository template for **`horizon-vrm-avatar`** avatar packs
 | --- | --- | --- | --- | --- |
 | [`vroid_vita_cc0`](packs/vroid_vita_cc0/) | Track A (`packs/`) | pixiv Inc. (VRoid Studio) | `CC0-1.0` | https://github.com/madjin/vrm-samples/blob/master/vroid/beta/Vita.vrm |
 | [`vroid_hair_sample_male_cc0`](packs/vroid_hair_sample_male_cc0/) | Track A (`packs/`) | pixiv Inc. (VRoid Studio) | `CC0-1.0` | https://github.com/madjin/vrm-samples/blob/master/vroid/beta/HairSample_Male.vrm |
+| [`vrm_seed_san`](packs/vrm_seed_san/) | Track A (`packs/`) | VirtualCast, Inc. | `VRM-Public-License-1.0` | https://github.com/vrm-c/vrm-specification/tree/master/samples/Seed-san |
+| [`vrm_constraint_twist_sample`](packs/vrm_constraint_twist_sample/) | Track A (`packs/`) | pixiv Inc. | `VRM-Public-License-1.0` | https://github.com/vrm-c/vrm-specification/tree/master/samples/VRM1_Constraint_Twist_Sample |
 | [`vrm_starter_anims`](animations/vrm_starter_anims/) | Track C (`animations/`) | TK256 & ZaberKo | `MIT` | https://github.com/tk256ailab/vrm-viewer & https://github.com/ZaberKo/vrm-studio |
 
 ---

@@ -1,0 +1,21 @@
+{
+  "id": "vrm_seed_san",
+  "name": "Seed-san (VRM 1.0 Official Sample)",
+  "author": "VirtualCast, Inc.",
+  "license": "VRM-Public-License-1.0",
+  "description": "Official VRM Consortium VRM 1.0 reference mascot featuring PBR + MToon materials, 18 preset expressions, 9 SpringBones, rotation constraints, and LookAt.",
+  "model": "seed_san.vrm",
+  "scale": 1.0,
+  "head_scale": 1.0,
+  "source_url": "https://github.com/vrm-c/vrm-specification/tree/master/samples/Seed-san",
+  "tags": [
+    "original",
+    "official-sample",
+    "vrm-1.0",
+    "non-vroid",
+    "pbr",
+    "mtoon",
+    "springbone",
+    "sfw"
+  ]
+}
