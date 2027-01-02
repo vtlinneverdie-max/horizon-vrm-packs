@@ -20,19 +20,19 @@ Official community repository template for **`horizon-vrm-avatar`** avatar packs
 
 ### 1. Track A — Full Avatar Packs (`packs/`) / 完整角色包
 1. Download the desired pack folder from `packs/<pack_id>/`.
-2. In-game, press **`K`** to open the VRM Avatar Menu, then **drag and drop the folder directly into the menu** (or copy it into your `vrm-avatars/` directory).
+2. In-game, press **`Y`** to open the VRM Avatar Menu, then **drag and drop the folder directly into the menu** (or copy it into your `vrm-avatars/` directory).
 
 1. 從 `packs/<pack_id>/` 下載想要的角色包資料夾。
-2. 進入遊戲後按下 **`K`** 鍵開啟角色選單，**直接將整個資料夾拖進遊戲內角色選單即可匯入**（或手動複製到 `vrm-avatars/` 目錄）。
+2. 進入遊戲後按下 **`Y`** 鍵開啟角色選單，**直接將整個資料夾拖進遊戲內角色選單即可匯入**（或手動複製到 `vrm-avatars/` 目錄）。
 
 ### 2. Track B — Config-Only Packs (`configs/`) / 純設定補丁包
 1. Open the pack's `README.md` or `pack.json` and download/purchase the `.vrm` model from the original creator's `model_download_url` or `store_url`.
 2. Place the downloaded `.vrm` file inside the config pack folder (matching the filename specified in `pack.json`, or leave a single `.vrm` in the folder).
-3. Press **`K`** in-game and **drag and drop the folder into the VRM Avatar Menu** to import.
+3. Press **`Y`** in-game and **drag and drop the folder into the VRM Avatar Menu** to import.
 
 1. 打開該設定包的 `README.md` 或 `pack.json`，透過 `model_download_url` 或 `store_url` 前往原作者頁面下載或購買 `.vrm` 模型。
 2. 將下載好的 `.vrm` 放進該設定包資料夾中（檔名對應 `pack.json` 的 `model` 欄位，或資料夾內僅放單一 `.vrm`）。
-3. 進入遊戲按 **`K`** 鍵，**直接將資料夾拖進角色選單即可匯入**。
+3. 進入遊戲按 **`Y`** 鍵，**直接將資料夾拖進角色選單即可匯入**。
 
 ### 3. Track C — Global Animation Packs (`animations/`) / 通用 `.vrma` 動作包
 1. Download the desired folder from `animations/<pack_id>/`.
